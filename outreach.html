@@ -438,6 +438,82 @@
       color:rgba(255,255,255,0.70);
       font-weight:800;
     }
+
+    /* FTC TOOLKIT */
+    .toolkit-shell{
+      display:grid;
+      grid-template-columns:0.72fr 1.28fr;
+      gap:24px;
+      align-items:stretch;
+    }
+    .toolkit-brand{
+      border:1px solid rgba(255,255,255,0.10);
+      border-radius:var(--radius);
+      background:rgba(255,255,255,0.02);
+      padding:28px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    .toolkit-logo{
+      width:136px;
+      height:136px;
+      object-fit:contain;
+      margin-bottom:16px;
+      border-radius:28px;
+      border:1px solid rgba(255,255,255,0.12);
+      background:rgba(11,18,36,0.68);
+      padding:10px;
+    }
+    .toolkit-name{
+      font-family:'Roboto Slab', serif;
+      font-size:1.55rem;
+      margin-bottom:6px;
+    }
+    .toolkit-made{
+      color:var(--muted);
+      font-weight:700;
+      margin-bottom:18px;
+    }
+    .toolkit-link{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 18px;
+      border-radius:12px;
+      background:linear-gradient(90deg,var(--accent),var(--accent-hover));
+      color:white;
+      font-weight:900;
+      box-shadow:0 10px 28px rgba(59,130,246,0.28);
+      transition:transform var(--transition), box-shadow var(--transition);
+    }
+    .toolkit-link:hover{
+      transform:translateY(-2px);
+      box-shadow:0 16px 38px rgba(59,130,246,0.42);
+    }
+    .toolkit-features{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:12px;
+    }
+    .toolkit-feature{
+      border:1px solid rgba(255,255,255,0.10);
+      border-radius:12px;
+      padding:14px;
+      background:rgba(255,255,255,0.02);
+    }
+    .toolkit-feature-title{
+      font-weight:900;
+      margin-bottom:4px;
+    }
+    .toolkit-feature-desc{
+      color:var(--muted);
+      font-size:0.95rem;
+      font-weight:600;
+      line-height:1.55;
+    }
     .team-mentor.static .site::after{ display:none; }
 
     /* CAROUSEL */
@@ -759,6 +835,7 @@
       .flyer-grid{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
       .people-grid{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
       .contact-grid{ grid-template-columns:1fr; }
+      .toolkit-shell{ grid-template-columns:1fr; }
     }
     @media (max-width:960px){
       .nav-links{ display:none; }
@@ -775,6 +852,7 @@
       .flyer-grid{ grid-template-columns:1fr; }
       .people-grid{ grid-template-columns:1fr; }
       .contact-shell{ padding:22px; }
+      .toolkit-features{ grid-template-columns:1fr; }
     }
     @media (max-width:480px){
       .nav{ height:70px; }
@@ -934,6 +1012,46 @@
     </div>
   </section>
 
+  <!-- FTC TOOLKIT -->
+  <section class="section section-a" id="ftc-toolkit">
+    <div class="container">
+      <h2 class="section-title">FTC Toolkit</h2>
+      <p class="section-text">
+        A collection of competition tools built by Cyber Sages to help FTC teams prepare, practice, and improve throughout the season.
+      </p>
+
+      <div class="card">
+        <div class="toolkit-shell">
+          <a class="toolkit-brand" href="https://ftctoolkit.app" target="_blank" rel="noopener" aria-label="Visit FTC Toolkit">
+            <img class="toolkit-logo" src="https://ftctoolkit.app/FTC-Toolkit-PWA-Logo-Dark.png" alt="FTC Toolkit logo" loading="lazy">
+            <div class="toolkit-name">FTC Toolkit</div>
+            <div class="toolkit-made">Built by Cyber Sages #23541</div>
+            <span class="toolkit-link">Visit FTC Toolkit</span>
+          </a>
+
+          <div class="toolkit-features">
+            <div class="toolkit-feature">
+              <div class="toolkit-feature-title">Judge Interview Prep</div>
+              <div class="toolkit-feature-desc">Practice with AI-generated judging questions, voice input, and rubric-based feedback.</div>
+            </div>
+            <div class="toolkit-feature">
+              <div class="toolkit-feature-title">Drill Timer</div>
+              <div class="toolkit-feature-desc">Time practice cycles, log scores, and track improvement across sessions.</div>
+            </div>
+            <div class="toolkit-feature">
+              <div class="toolkit-feature-title">Robot Changelog</div>
+              <div class="toolkit-feature-desc">Record robot changes, tuning, and fixes so the team can track every iteration.</div>
+            </div>
+            <div class="toolkit-feature">
+              <div class="toolkit-feature-title">Pre-Comp Checklist</div>
+              <div class="toolkit-feature-desc">Keep parts and inspection items organized for every event.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- GALLERY -->
   <section class="section section-a">
     <div class="container">
@@ -969,22 +1087,31 @@
 
       <div class="card">
         <div class="flyer-grid">
-          <a class="flyer" href="https://drive.google.com/file/d/1ip2Hw81-IfTo8N94A_7VFJDeHJrrWKDj/view?usp=sharing" target="_blank" rel="noopener">
+          <a class="flyer" href="https://drive.google.com/file/d/1pCSVbygbcAXYo5II5Fr-oisVwXTwPZ-P/view?usp=sharing" target="_blank" rel="noopener">
             <div class="flyer-thumb-wrap">
-              <img class="flyer-thumb" src="images/Camp-Flyer.jpeg" alt="Flyer thumbnail 1" loading="lazy">
+              <img class="flyer-thumb" src="images/CAD Camp Flyer-3.jpg" alt="Flyer thumbnail 1" loading="lazy">
             </div>
             <div class="flyer-body">
-              <div class="flyer-title">Robotics Workshop Flyer</div>
+              <div class="flyer-title">CAD Camp Flyer</div>
               <div class="flyer-desc">Intro session covering basics and CADing.</div>
             </div>
           </a>
 
+          <a class="flyer" href="https://drive.google.com/file/d/1NxhmtyL4Ld9Gz9L6whcxzWjSTc20ZivA/view?usp=drive_link" target="_blank" rel="noopener">
+            <div class="flyer-thumb-wrap">
+              <img class="flyer-thumb" src="images/Hackathon_Flyer.jpeg" alt="Flyer thumbnail 3" loading="lazy">
+            </div>
+            <div class="flyer-body">
+              <div class="flyer-title">Hackathon Flyer</div>
+              <div class="flyer-desc">Hackathon, teaching the basics of machine learning and java.</div>
+            </div>
+          </a>
           <a class="flyer" href="https://drive.google.com/file/d/1NMDiQMQuErI1Gu8TnqWMJtR-8S6rnB_N/view?usp=sharing" target="_blank" rel="noopener">
             <div class="flyer-thumb-wrap">
               <img class="flyer-thumb" src="images/Donation-Page.png" alt="Flyer thumbnail 3" loading="lazy">
             </div>
             <div class="flyer-body">
-              <div class="flyer-title">Donation Handout</div>
+              <div class="flyer-title">Sponsorship Packet</div>
               <div class="flyer-desc">Overview for donations.</div>
             </div>
           </a>
